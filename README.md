@@ -1,4 +1,4 @@
-# Hi, I'm Maximilian Locke
+# Hi, I'm Maximilian Locke 🦥
 <img src="https://avatars.githubusercontent.com/u/120924385?v=4" width="120" align="right" alt="My sloth GitHub avatar">
 
 [![GitHub followers](https://img.shields.io/github/followers/derlocke-ng?style=flat-square&logo=github&label=followers)](https://github.com/derlocke-ng?tab=followers)
@@ -6,95 +6,68 @@
 [![Website](https://img.shields.io/badge/website-kiwi--network.eu-2ea44f?style=flat-square)](https://kiwi-network.eu)
 [![PayPal](https://img.shields.io/badge/PayPal-support%20the%20work-0070ba?style=flat-square&logo=paypal&logoColor=white)](https://paypal.me/derlockeNG)
 
-Self-employed in Germany as **[derlocke Linux & IT](https://derlocke.com)**: Linux servers, networks and VPNs, automation, and
-websites for businesses and clubs. I also build Linux desktop tools, private-networking software, and web apps. Most of my current work is part of
-**[Kiwi Network](https://github.com/derlocke-ng/kiwi-network)**; smaller tools, experiments, and older
-projects are below.
+I fix and build stuff: 🐧 Linux, 🥝 networks and VPNs, ⚙️ automation, 🌐 web apps. Self-employed in Germany as
+**[derlocke Linux & IT](https://derlocke.com)**.
+
+Most of my time goes into **[Kiwi Network](https://kiwi-network.eu)**: your own cloud, on your own machines. The rest is tools I needed
+myself, a game mod, and some things that are just bad :D
 
 ## Featured projects
 
-| Project | What it is | Live GitHub counters |
-| --- | --- | --- |
-| [kiwi-network](https://github.com/derlocke-ng/kiwi-network) | Website and documentation of the Kiwi Network. [Start here](https://kiwi-network.eu/docs/server/). | ![stars](https://img.shields.io/github/stars/derlocke-ng/kiwi-network?style=flat-square&label=stars) ![open issues](https://img.shields.io/github/issues/derlocke-ng/kiwi-network?style=flat-square&label=open) ![closed issues](https://img.shields.io/github/issues-closed/derlocke-ng/kiwi-network?style=flat-square&label=closed) |
-| [kiwi-server](https://github.com/derlocke-ng/kiwi-server) | Set up and maintain a private network of your own machines, with services behind WireGuard, scheduled updates, nightly backups, and encrypted disks. | ![stars](https://img.shields.io/github/stars/derlocke-ng/kiwi-server?style=flat-square&label=stars) ![downloads](https://img.shields.io/github/downloads/derlocke-ng/kiwi-server/total?style=flat-square&label=downloads) ![open issues](https://img.shields.io/github/issues/derlocke-ng/kiwi-server?style=flat-square&label=open) ![closed issues](https://img.shields.io/github/issues-closed/derlocke-ng/kiwi-server?style=flat-square&label=closed) |
-| [kiwi-proxy](https://github.com/derlocke-ng/kiwi-proxy) | Named VPN and SOCKS5 exits in rootless Podman gateways for browsers, testing tools, and other containers. | ![stars](https://img.shields.io/github/stars/derlocke-ng/kiwi-proxy?style=flat-square&label=stars) ![open issues](https://img.shields.io/github/issues/derlocke-ng/kiwi-proxy?style=flat-square&label=open) ![closed issues](https://img.shields.io/github/issues-closed/derlocke-ng/kiwi-proxy?style=flat-square&label=closed) |
-| [kiwi-fox](https://github.com/derlocke-ng/kiwi-fox) | Persistent Firefox, LibreWolf, Camoufox, and Tor Browser profiles in rootless Podman, usually routed through their own kiwi-proxy exit. | ![stars](https://img.shields.io/github/stars/derlocke-ng/kiwi-fox?style=flat-square&label=stars) ![open issues](https://img.shields.io/github/issues/derlocke-ng/kiwi-fox?style=flat-square&label=open) ![closed issues](https://img.shields.io/github/issues-closed/derlocke-ng/kiwi-fox?style=flat-square&label=closed) |
-| [kiwi-updater](https://github.com/derlocke-ng/kiwi-updater) | Install and update open-source apps from git catalogs, with a CLI and a GTK desktop app. | ![stars](https://img.shields.io/github/stars/derlocke-ng/kiwi-updater?style=flat-square&label=stars) ![open issues](https://img.shields.io/github/issues/derlocke-ng/kiwi-updater?style=flat-square&label=open) ![closed issues](https://img.shields.io/github/issues-closed/derlocke-ng/kiwi-updater?style=flat-square&label=closed) |
-| [kiwi-app](https://github.com/derlocke-ng/kiwi-app) | Your Kiwi Network on an Android phone: its VPN, its services, and the care of its machines. | ![stars](https://img.shields.io/github/stars/derlocke-ng/kiwi-app?style=flat-square&label=stars) ![downloads](https://img.shields.io/github/downloads/derlocke-ng/kiwi-app/total?style=flat-square&label=downloads) ![open issues](https://img.shields.io/github/issues/derlocke-ng/kiwi-app?style=flat-square&label=open) ![closed issues](https://img.shields.io/github/issues-closed/derlocke-ng/kiwi-app?style=flat-square&label=closed) |
-| [QDQuickSave](https://github.com/derlocke-ng/queens-maiden-save-mod) | Quicksave and quickload for *Queen's Domain*, with separate save files and configurable hotkeys. | ![stars](https://img.shields.io/github/stars/derlocke-ng/queens-maiden-save-mod?style=flat-square&label=stars) ![downloads](https://img.shields.io/github/downloads/derlocke-ng/queens-maiden-save-mod/total?style=flat-square&label=downloads) ![open issues](https://img.shields.io/github/issues/derlocke-ng/queens-maiden-save-mod?style=flat-square&label=open) ![closed issues](https://img.shields.io/github/issues-closed/derlocke-ng/queens-maiden-save-mod?style=flat-square&label=closed) |
+| | Project | What it is | Live from GitHub |
+| :-: | --- | --- | --- |
+| <img src="https://raw.githubusercontent.com/derlocke-ng/kiwi-icons/main/png/classic/128/kiwi-network.png" width="36" alt=""> | **[kiwi-network](https://github.com/derlocke-ng/kiwi-network)** | Start here! 🥝 Website and docs for everything Kiwi. | ![last commit](https://img.shields.io/github/last-commit/derlocke-ng/kiwi-network?style=flat-square&label=last%20commit) ![stars](https://img.shields.io/github/stars/derlocke-ng/kiwi-network?style=flat-square&label=stars&color=dfb317) |
+| <img src="https://raw.githubusercontent.com/derlocke-ng/kiwi-icons/main/png/classic/128/kiwi-server.png" width="36" alt=""> | **[kiwi-server](https://github.com/derlocke-ng/kiwi-server)** | Your own cloud at home: files, photos, passwords, chat, all behind your own VPN. Installs from a USB stick, updates itself, backs up every night. | ![version](https://img.shields.io/github/v/release/derlocke-ng/kiwi-server?style=flat-square&label=version&color=2ea44f) ![last commit](https://img.shields.io/github/last-commit/derlocke-ng/kiwi-server?style=flat-square&label=last%20commit) ![downloads](https://img.shields.io/github/downloads/derlocke-ng/kiwi-server/total?style=flat-square&label=downloads) ![stars](https://img.shields.io/github/stars/derlocke-ng/kiwi-server?style=flat-square&label=stars&color=dfb317) |
+| <img src="https://raw.githubusercontent.com/derlocke-ng/kiwi-icons/main/png/classic/128/kiwi-app.png" width="36" alt=""> | **[kiwi-app](https://github.com/derlocke-ng/kiwi-app)** | The same network on your Android phone, VPN included. | ![version](https://img.shields.io/github/v/release/derlocke-ng/kiwi-app?style=flat-square&label=version&color=2ea44f) ![last commit](https://img.shields.io/github/last-commit/derlocke-ng/kiwi-app?style=flat-square&label=last%20commit) ![downloads](https://img.shields.io/github/downloads/derlocke-ng/kiwi-app/total?style=flat-square&label=downloads) ![stars](https://img.shields.io/github/stars/derlocke-ng/kiwi-app?style=flat-square&label=stars&color=dfb317) |
+| <img src="https://raw.githubusercontent.com/derlocke-ng/kiwi-icons/main/png/classic/128/kiwi-updater.png" width="36" alt=""> | **[kiwi-updater](https://github.com/derlocke-ng/kiwi-updater)** | The Kiwi App Store. Apps straight from git, no account. | ![version](https://img.shields.io/github/v/release/derlocke-ng/kiwi-updater?style=flat-square&label=version&color=2ea44f) ![last commit](https://img.shields.io/github/last-commit/derlocke-ng/kiwi-updater?style=flat-square&label=last%20commit) ![stars](https://img.shields.io/github/stars/derlocke-ng/kiwi-updater?style=flat-square&label=stars&color=dfb317) |
+| <img src="https://raw.githubusercontent.com/derlocke-ng/kiwi-icons/main/png/classic/128/kiwi-proxy.png" width="36" alt=""> | **[kiwi-proxy](https://github.com/derlocke-ng/kiwi-proxy)** | Every VPN, SOCKS5 or Tor connection in its own container. | ![version](https://img.shields.io/github/v/release/derlocke-ng/kiwi-proxy?style=flat-square&label=version&color=2ea44f) ![last commit](https://img.shields.io/github/last-commit/derlocke-ng/kiwi-proxy?style=flat-square&label=last%20commit) ![stars](https://img.shields.io/github/stars/derlocke-ng/kiwi-proxy?style=flat-square&label=stars&color=dfb317) |
+| <img src="https://raw.githubusercontent.com/derlocke-ng/kiwi-icons/main/png/classic/128/kiwi-fox.png" width="36" alt=""> | **[kiwi-fox](https://github.com/derlocke-ng/kiwi-fox)** | Portable and usually proxified Firefox profiles. Camoufox, LibreWolf and Tor Browser too. | ![version](https://img.shields.io/github/v/release/derlocke-ng/kiwi-fox?style=flat-square&label=version&color=2ea44f) ![last commit](https://img.shields.io/github/last-commit/derlocke-ng/kiwi-fox?style=flat-square&label=last%20commit) ![stars](https://img.shields.io/github/stars/derlocke-ng/kiwi-fox?style=flat-square&label=stars&color=dfb317) |
+| 🎮 | **[QDQuickSave](https://github.com/derlocke-ng/queens-maiden-save-mod)** | Quicksave for *Queen's Domain*. F5 saves, F9 twice loads. My most downloaded project is a game mod, lol. | ![version](https://img.shields.io/github/v/release/derlocke-ng/queens-maiden-save-mod?style=flat-square&label=version&color=2ea44f) ![last commit](https://img.shields.io/github/last-commit/derlocke-ng/queens-maiden-save-mod?style=flat-square&label=last%20commit) ![downloads](https://img.shields.io/github/downloads/derlocke-ng/queens-maiden-save-mod/total?style=flat-square&label=downloads) ![stars](https://img.shields.io/github/stars/derlocke-ng/queens-maiden-save-mod?style=flat-square&label=stars&color=dfb317) |
 
-*Download counters cover GitHub release assets, not installations.*
+*Downloads are files from the releases, not installations.*
 
-## More Kiwi Network projects
+## More Kiwi stuff
 
-- **Network and services:** [kiwi-modules](https://github.com/derlocke-ng/kiwi-modules)
-  ([community](https://github.com/derlocke-ng/kiwi-modules-community),
-  [personal](https://github.com/derlocke-ng/kiwi-modules-personal)),
-  [kiwi-stack](https://github.com/derlocke-ng/kiwi-stack),
-  [kiwi-custodia](https://github.com/derlocke-ng/kiwi-custodia), and
-  [kiwi-hotspot](https://github.com/derlocke-ng/kiwi-hotspot).
-- **Desktop and privacy:** [kiwi-killswitch](https://github.com/derlocke-ng/kiwi-killswitch),
-  [ensconce](https://github.com/derlocke-ng/ensconce),
-  [gnome-monitor](https://github.com/derlocke-ng/gnome-monitor),
-  [syncman](https://github.com/derlocke-ng/syncman), and
-  [kiwi-cli-tools-desktop](https://github.com/derlocke-ng/kiwi-cli-tools-desktop).
-- **Proxy provider plugins:** [VPN](https://github.com/derlocke-ng/kiwi-plugin-vpn),
-  [Tor](https://github.com/derlocke-ng/kiwi-plugin-tor),
-  [Mysterium](https://github.com/derlocke-ng/kiwi-plugin-myst), and
-  [9proxy](https://github.com/derlocke-ng/kiwi-plugin-9proxy).
-- **Apps, catalogs, and assets:** [kiwi-framework](https://github.com/derlocke-ng/kiwi-framework),
-  [Armory](https://github.com/derlocke-ng/armory),
-  [kiwi-web-catalog](https://github.com/derlocke-ng/kiwi-web-catalog),
-  [kiwi-catalog](https://github.com/derlocke-ng/kiwi-catalog)
-  ([development](https://github.com/derlocke-ng/kiwi-catalog-dev)),
-  [kiwi-template](https://github.com/derlocke-ng/kiwi-template), and
-  [kiwi-icons](https://github.com/derlocke-ng/kiwi-icons).
-- **Explicitly experimental:** [phoenix-desktop](https://github.com/derlocke-ng/phoenix-desktop)
-  (experimental Bluefin images) and [kiwi-agent](https://github.com/derlocke-ng/kiwi-agent)
-  (first version, not yet tried on an enrolled desktop).
+- 🌐 **Network:** [kiwi-modules](https://github.com/derlocke-ng/kiwi-modules) ([community](https://github.com/derlocke-ng/kiwi-modules-community), [personal](https://github.com/derlocke-ng/kiwi-modules-personal)) and [kiwi-stack](https://github.com/derlocke-ng/kiwi-stack), the parts kiwi-server is made of
+- 🖥️ **Desktop:** [kiwi-killswitch](https://github.com/derlocke-ng/kiwi-killswitch) (no VPN, no Internet), [ensconce](https://github.com/derlocke-ng/ensconce) (sets up a fresh Bluefin), [gnome-monitor](https://github.com/derlocke-ng/gnome-monitor) (a display manager, a different kind), [syncman](https://github.com/derlocke-ng/syncman) (keeps savegames in sync), [kiwi-cli-tools-desktop](https://github.com/derlocke-ng/kiwi-cli-tools-desktop) (small but useful)
+- 📦 **Isolation:** [kiwi-custodia](https://github.com/derlocke-ng/kiwi-custodia) (a Linux box per client network) and [kiwi-hotspot](https://github.com/derlocke-ng/kiwi-hotspot) (a Wi-Fi hotspot that goes through a proxy)
+- 🔌 **Proxy plugins:** [VPN](https://github.com/derlocke-ng/kiwi-plugin-vpn), [Tor](https://github.com/derlocke-ng/kiwi-plugin-tor), [Mysterium](https://github.com/derlocke-ng/kiwi-plugin-myst), [9proxy](https://github.com/derlocke-ng/kiwi-plugin-9proxy)
+- 🧩 **Community hubs:** [kiwi-framework](https://github.com/derlocke-ng/kiwi-framework), [Armory](https://github.com/derlocke-ng/armory) (the first hub) and [kiwi-web-catalog](https://github.com/derlocke-ng/kiwi-web-catalog)
+- 🎨 **For builders:** [kiwi-catalog](https://github.com/derlocke-ng/kiwi-catalog) ([dev](https://github.com/derlocke-ng/kiwi-catalog-dev)), [kiwi-template](https://github.com/derlocke-ng/kiwi-template), [kiwi-icons](https://github.com/derlocke-ng/kiwi-icons)
+- 🔥 **Experimental, may break:** [phoenix-desktop](https://github.com/derlocke-ng/phoenix-desktop) (my Bluefin images) and [kiwi-agent](https://github.com/derlocke-ng/kiwi-agent)
 
-## Other projects and experiments
+## Other stuff
 
 | Project | What it is |
 | --- | --- |
-| [kiwi-gen](https://github.com/derlocke-ng/kiwi-gen) | Browser-based SSH key, SSH certificate, and TLS certificate manager with an encrypted local vault. |
-| [mullvad-socks5](https://github.com/derlocke-ng/mullvad-socks5) | Mullvad SOCKS5 proxy lists for FoxyProxy and private DNS configurations. |
-| [derlocke-blog](https://github.com/derlocke-ng/derlocke-blog) | Personal static blog built on Kiwi Blog 2, with a browser-based admin panel. |
-| [smartfritz](https://github.com/derlocke-ng/smartfritz) | Personal grow-light scheduler. |
-| [asterix-remastered](https://github.com/derlocke-ng/asterix-remastered) | A vibe-coded remaster of the 1996 DOS game *Asterix & Obelix*. |
-| [emuOS](https://github.com/derlocke-ng/emuOS) | Design for a portable, encrypted emulation OS. **Design phase; no code yet.** |
+| [kiwi-gen](https://github.com/derlocke-ng/kiwi-gen) | SSH keys and certificates, made in the browser. |
+| [mullvad-socks5](https://github.com/derlocke-ng/mullvad-socks5) | Checks Mullvad's SOCKS5 servers and turns them into lists for FoxyProxy and DNS. |
+| [smartfritz](https://github.com/derlocke-ng/smartfritz) | Switches my grow lights through the FRITZ!Box. |
+| [asterix-remastered](https://github.com/derlocke-ng/asterix-remastered) | A 100% vibe-coded remaster of the 1996 DOS game *Asterix & Obelix*. |
+| [emuOS](https://github.com/derlocke-ng/emuOS) | An encrypted OS just for emulation. **Only a plan so far, no code.** |
+| [wallpapers](https://github.com/derlocke-ng/wallpapers) | Wallpapers with kiwis on them. |
 
 <details>
-<summary><strong>More public repositories</strong></summary>
+<summary><strong>The rest, and the graveyard 🪦</strong></summary>
 
-- **Websites and assets:** [freelancing](https://github.com/derlocke-ng/freelancing),
-  [dlhost-eu](https://github.com/derlocke-ng/dlhost-eu),
-  [webdemos](https://github.com/derlocke-ng/webdemos), and
-  [wallpapers](https://github.com/derlocke-ng/wallpapers).
-- **Additional repositories:** [kiwi-desktop](https://github.com/derlocke-ng/kiwi-desktop),
-  [kiwi-game](https://github.com/derlocke-ng/kiwi-game),
-  [kiwi-mail](https://github.com/derlocke-ng/kiwi-mail),
-  [kiwi-os](https://github.com/derlocke-ng/kiwi-os),
-  [kiwi-providers](https://github.com/derlocke-ng/kiwi-providers),
-  [kiwi-network-welcome](https://github.com/derlocke-ng/kiwi-network-welcome),
-  [phoenix-docs](https://github.com/derlocke-ng/phoenix-docs), and
-  [phoenix-server](https://github.com/derlocke-ng/phoenix-server).
-- **Forks:** [fullscreen-avoider-ng](https://github.com/derlocke-ng/fullscreen-avoider-ng) and
-  [strfry](https://github.com/derlocke-ng/strfry).
-- **Archived:** [EnigmaJS](https://github.com/derlocke-ng/EnigmaJS),
-  [awesome-linux](https://github.com/derlocke-ng/awesome-linux),
-  [devboard](https://github.com/derlocke-ng/devboard),
-  [pongjs](https://github.com/derlocke-ng/pongjs), and
-  [weaponized-js](https://github.com/derlocke-ng/weaponized-js).
+- **Websites:** [freelancing](https://github.com/derlocke-ng/freelancing), [derlocke-blog](https://github.com/derlocke-ng/derlocke-blog), [dlhost-eu](https://github.com/derlocke-ng/dlhost-eu), [webdemos](https://github.com/derlocke-ng/webdemos)
+- **Just a name or an idea so far:** [kiwi-desktop](https://github.com/derlocke-ng/kiwi-desktop), [kiwi-game](https://github.com/derlocke-ng/kiwi-game), [kiwi-mail](https://github.com/derlocke-ng/kiwi-mail), [kiwi-os](https://github.com/derlocke-ng/kiwi-os), [kiwi-providers](https://github.com/derlocke-ng/kiwi-providers), [kiwi-network-welcome](https://github.com/derlocke-ng/kiwi-network-welcome), [phoenix-docs](https://github.com/derlocke-ng/phoenix-docs), [phoenix-server](https://github.com/derlocke-ng/phoenix-server)
+- **Forks:** [fullscreen-avoider-ng](https://github.com/derlocke-ng/fullscreen-avoider-ng), [strfry](https://github.com/derlocke-ng/strfry)
+- **Graveyard:** [EnigmaJS](https://github.com/derlocke-ng/EnigmaJS) (private chat that leaves no trace, kinda xD), [pongjs](https://github.com/derlocke-ng/pongjs) (Pong over p2p. IT'S BAD!), [devboard](https://github.com/derlocke-ng/devboard), [weaponized-js](https://github.com/derlocke-ng/weaponized-js), [awesome-linux](https://github.com/derlocke-ng/awesome-linux)
 
 </details>
 
+## Need help with your IT?
+
+I set up Linux servers, networks, VPNs and websites, and look after them if you want. For small companies, clubs and private people, remote or
+around Nuremberg. Auf Deutsch geht natürlich auch.
+
+➡️ **[derlocke.com](https://derlocke.com)** · [info@derlocke.com](mailto:info@derlocke.com)
+
 ## Support the work
 
-If something I built is useful to you, you can support continued development and maintenance:
+If something here is useful to you:
 
 [![Support via PayPal](https://img.shields.io/badge/PayPal-support%20with%20PayPal.me-0070ba?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/derlockeNG)
 
-**Contact:** [derlocke.com](https://derlocke.com) ·
-[kiwi-network.eu](https://kiwi-network.eu) ·
-[info@derlocke.com](mailto:info@derlocke.com)
+<sub>Made with AI (Claude, GitHub Copilot) and tested before release. Found a bug? Please tell me.</sub>
